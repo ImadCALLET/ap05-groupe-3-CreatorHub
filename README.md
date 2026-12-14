@@ -59,11 +59,3 @@ Ce fichier Excel contient le support de calcul utilisé pour déterminer les lon
 Ce tableur permet de centraliser et de calculer les métrages de câbles nécessaires au déploiement de la nouvelle infrastructure réseau. Il contribue à estimer les quantités de matériel à prévoir pour préparer le devis et organiser les travaux.
 
 **Réalisation :** Deïbi Lasserre et Imad Callet ont travaillé ensemble sur ce document.
-
----
-
-## Conclusion
-
-L'ensemble de ces livrables constitue le dossier technique et financier du projet Creator Hub. Ils permettent de justifier les choix techniques, de comparer les équipements, d'estimer les coûts et de préparer la rénovation de l'infrastructure réseau.
-
-**Projet réalisé en collaboration par Deïbi Lasserre et Imad Callet.**
